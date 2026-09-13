@@ -12,7 +12,7 @@ int main() {
     std::cout << "I have chosen a number between 1 and 100. Try to guess it!" << std::endl;
 
     while (guess != target) {
-        std::cout << "Enter your guess: ";
+        std::cout << "Enter your guesss: ";
         std::cin >> guess;
         attempts++;
 
